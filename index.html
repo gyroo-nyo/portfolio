@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepanshu — AI/ML Engineer</title>
+  <meta name="description" content="Portfolio of Deepanshu, an AI/ML Engineer specializing in Deep Learning, NLP, and Computer Vision. Building the future with intelligent systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div id="cursor" class="cursor"></div>
+  <div id="cursor-glow" class="cursor-glow"></div>
+
+  <!-- Floating Navigation -->
+  <nav id="nav" class="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">D<span class="accent">.</span></a>
+      <div class="nav-links">
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#journey" class="nav-link" data-section="journey">Journey</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </div>
+      <a href="#contact" class="nav-cta">Let's Talk</a>
+    </div>
+  </nav>
+
+  <!-- Ambient Background -->
+  <div id="ambient-bg" class="ambient-bg">
+    <canvas id="bg-canvas"></canvas>
+    <div class="gradient-orb gradient-orb-1"></div>
+    <div class="gradient-orb gradient-orb-2"></div>
+    <div class="gradient-orb gradient-orb-3"></div>
+    <div class="noise-overlay"></div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- ═══════════════ HERO SECTION ═══════════════ -->
+    <section id="hero" class="section hero-section">
+      <canvas id="neural-canvas" class="neural-canvas"></canvas>
+      <div class="hero-content">
+        <div class="hero-badge" data-animate="fade-up" data-delay="0.4">
+          <span class="badge-dot"></span>
+          <span>AI / ML Engineer</span>
+        </div>
+        <h1 class="hero-title" data-animate="fade-up" data-delay="0.6">
+          <span class="title-line">
+            <span class="title-word" data-char-animate>Deepanshu</span>
+          </span>
+        </h1>
+        <p class="hero-subtitle" data-animate="fade-up" data-delay="0.9">
+          Engineering intelligent systems at the intersection of<br />
+          <span class="accent-text">deep learning</span>, <span class="accent-text">natural language</span>, and <span class="accent-text">computer vision</span>.
+        </p>
+        <div class="hero-actions" data-animate="fade-up" data-delay="1.2">
+          <a href="#projects" class="btn btn-primary">
+            <span>View Projects</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#about" class="btn btn-glass">
+            <span>Learn More</span>
+          </a>
+        </div>
+        <div class="hero-stats" data-animate="fade-up" data-delay="1.5">
+          <div class="stat">
+            <span class="stat-number" data-count="15">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number" data-count="3">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Years Learning</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number" data-count="5">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Research Areas</span>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator" data-animate="fade-up" data-delay="2.0">
+        <div class="scroll-line"></div>
+        <span>Scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- ═══════════════ ABOUT SECTION ═══════════════ -->
+    <section id="about" class="section about-section">
+      <div class="section-container">
+        <div class="about-grid">
+          <div class="about-visual" data-animate="fade-right">
+            <div class="about-image-frame">
+              <div class="frame-border"></div>
+              <div class="about-avatar">
+                <div class="avatar-glow"></div>
+                <div class="avatar-placeholder">
+                  <svg viewBox="0 0 120 120" fill="none">
+                    <circle cx="60" cy="45" r="22" stroke="rgba(99,102,241,0.6)" stroke-width="1.5" fill="rgba(99,102,241,0.08)"/>
+                    <path d="M20 105c0-22 18-40 40-40s40 18 40 40" stroke="rgba(99,102,241,0.6)" stroke-width="1.5" fill="rgba(99,102,241,0.05)"/>
+                    <circle cx="60" cy="60" r="58" stroke="rgba(99,102,241,0.15)" stroke-width="0.5"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="about-decorators">
+                <div class="decorator decorator-1"></div>
+                <div class="decorator decorator-2"></div>
+                <div class="decorator decorator-3"></div>
+              </div>
+            </div>
+          </div>
+          <div class="about-content" data-animate="fade-left">
+            <span class="section-label">About</span>
+            <h2 class="section-title">Crafting intelligence<br /><span class="accent-text">from data.</span></h2>
+            <p class="about-text">
+              I'm a BTech student specializing in Artificial Intelligence & Machine Learning, passionate about pushing the boundaries of what intelligent systems can achieve. My work spans deep learning architectures, natural language processing, and computer vision — building models that don't just learn, but understand.
+            </p>
+            <p class="about-text">
+              Every project is an opportunity to solve complex problems with elegant solutions, blending mathematical rigor with creative engineering.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <div class="highlight-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                </div>
+                <div>
+                  <h4>Deep Learning</h4>
+                  <p>Neural architectures & optimization</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                </div>
+                <div>
+                  <h4>NLP</h4>
+                  <p>Language understanding & generation</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </div>
+                <div>
+                  <h4>Computer Vision</h4>
+                  <p>Visual perception & understanding</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ SKILLS SECTION ═══════════════ -->
+    <section id="skills" class="section skills-section">
+      <div class="section-container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-label">Expertise</span>
+          <h2 class="section-title">Neural network<br /><span class="accent-text">of skills.</span></h2>
+          <p class="section-desc">Hover over nodes to explore connections and proficiency levels.</p>
+        </div>
+        <div class="skills-canvas-wrapper" data-animate="fade-up" data-delay="0.3">
+          <canvas id="skills-canvas"></canvas>
+          <div id="skill-tooltip" class="skill-tooltip"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ PROJECTS SECTION ═══════════════ -->
+    <section id="projects" class="section projects-section">
+      <div class="section-container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-label">Work</span>
+          <h2 class="section-title">Selected<br /><span class="accent-text">projects.</span></h2>
+        </div>
+        <div class="projects-grid" id="projects-grid">
+
+          <article class="project-card" data-animate="fade-up" data-delay="0.1">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <div class="card-header">
+                <span class="card-tag">Deep Learning</span>
+                <span class="card-tag">Computer Vision</span>
+              </div>
+              <h3 class="card-title">Neural Style Transfer Engine</h3>
+              <p class="card-desc">Real-time artistic style transfer using adaptive instance normalization. Transforms photos into artwork of any style with a single forward pass.</p>
+              <div class="card-tech">
+                <span>PyTorch</span>
+                <span>CNN</span>
+                <span>AdaIN</span>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="card-link">
+                  View Project
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate="fade-up" data-delay="0.2">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <div class="card-header">
+                <span class="card-tag">NLP</span>
+                <span class="card-tag">Transformers</span>
+              </div>
+              <h3 class="card-title">Conversational AI Assistant</h3>
+              <p class="card-desc">Fine-tuned large language model for domain-specific conversations with retrieval-augmented generation for accurate, contextual responses.</p>
+              <div class="card-tech">
+                <span>Transformers</span>
+                <span>RAG</span>
+                <span>LangChain</span>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="card-link">
+                  View Project
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate="fade-up" data-delay="0.3">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <div class="card-header">
+                <span class="card-tag">Computer Vision</span>
+                <span class="card-tag">MLOps</span>
+              </div>
+              <h3 class="card-title">Real-time Object Detection</h3>
+              <p class="card-desc">Custom YOLO-based detection system optimized for edge deployment. Achieves 60+ FPS on mobile devices with model quantization.</p>
+              <div class="card-tech">
+                <span>YOLO</span>
+                <span>TensorRT</span>
+                <span>ONNX</span>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="card-link">
+                  View Project
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate="fade-up" data-delay="0.4">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <div class="card-header">
+                <span class="card-tag">Generative AI</span>
+                <span class="card-tag">Research</span>
+              </div>
+              <h3 class="card-title">Diffusion Image Generator</h3>
+              <p class="card-desc">Implementation of denoising diffusion probabilistic models for high-fidelity image synthesis with classifier-free guidance.</p>
+              <div class="card-tech">
+                <span>Diffusion</span>
+                <span>U-Net</span>
+                <span>PyTorch</span>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="card-link">
+                  View Project
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ JOURNEY SECTION ═══════════════ -->
+    <section id="journey" class="section journey-section">
+      <div class="section-container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-label">Timeline</span>
+          <h2 class="section-title">Learning<br /><span class="accent-text">journey.</span></h2>
+        </div>
+        <div class="timeline" id="timeline">
+          <div class="timeline-line">
+            <div class="timeline-progress" id="timeline-progress"></div>
+          </div>
+
+          <div class="timeline-item" data-animate="timeline">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-ring"></div>
+            </div>
+            <div class="timeline-card glass-panel">
+              <span class="timeline-year">2023</span>
+              <h3>The Beginning</h3>
+              <p>Started BTech in AI & ML. First exposure to Python, data structures, and the mathematical foundations of machine learning.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-animate="timeline">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-ring"></div>
+            </div>
+            <div class="timeline-card glass-panel">
+              <span class="timeline-year">2023</span>
+              <h3>Deep Dive into ML</h3>
+              <p>Explored supervised and unsupervised learning. Built first classification and regression models. Competed in Kaggle competitions.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-animate="timeline">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-ring"></div>
+            </div>
+            <div class="timeline-card glass-panel">
+              <span class="timeline-year">2024</span>
+              <h3>Neural Networks & Deep Learning</h3>
+              <p>Mastered CNN, RNN, and Transformer architectures. Built computer vision and NLP projects from scratch using PyTorch.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-animate="timeline">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-ring"></div>
+            </div>
+            <div class="timeline-card glass-panel">
+              <span class="timeline-year">2024</span>
+              <h3>Advanced Research</h3>
+              <p>Explored generative models, diffusion processes, and reinforcement learning. Started contributing to open-source ML projects.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-animate="timeline">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-ring"></div>
+            </div>
+            <div class="timeline-card glass-panel">
+              <span class="timeline-year">2025</span>
+              <h3>Building & Shipping</h3>
+              <p>Focus on deploying ML models to production. Learning MLOps, model optimization, and building end-to-end AI systems that solve real problems.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ CONTACT SECTION ═══════════════ -->
+    <section id="contact" class="section contact-section">
+      <div class="section-container">
+        <div class="contact-content" data-animate="fade-up">
+          <span class="section-label">Connect</span>
+          <h2 class="contact-title">Let's build something<br /><span class="accent-text">extraordinary.</span></h2>
+          <p class="contact-desc">Interested in collaborating on AI/ML projects, research, or just want to chat about the future of intelligence?</p>
+          <div class="contact-actions">
+            <a href="mailto:hello@deepanshu.dev" class="btn btn-primary btn-large">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>Get in Touch</span>
+            </a>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>&copy; 2025 Deepanshu. Crafted with precision.</span>
+      <span class="footer-accent">Building the future with AI.</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
